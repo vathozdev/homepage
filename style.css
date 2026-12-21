@@ -1,5 +1,65 @@
 * {
-    box-sizing: border-box;
-    margin: 0;
-    font-family: 'Plus Jakarta Sans', sans-serif;
+  box-sizing: border-box;
+  margin: 0;
+  outline: 1px solid rgba(255, 0, 0, 0.4);
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+.hero {
+  padding-inline: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+#pp {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#pp img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 2.75rem);
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+#about {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 12px;
+}
+
+#about p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  width: 100%;
+}
+
+nav a {
+  transition: opacity 0.2s ease;
+}
+
+nav a:hover {
+  opacity: 0.7;
 }
