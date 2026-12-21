@@ -3,12 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Homepage</title>
+    <title>Homepage — Vathoz Dev</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link href="https://googleapis.com" rel="stylesheet" />
   </head>
   <body>
-    <section class="hero">
+    <header class="hero">
       <div id="pp">
-        <img alt="will be updated" src="img.jpg" srcset="img.jpg 1x" />
+        <img src="img.jpg" srcset="img.jpg 1x" alt="Portrait of Vathoz Dev" />
         <h1>Vathoz Dev</h1>
       </div>
       <div id="about">
@@ -19,235 +23,174 @@
           eveniet quibusdam, vero, quia doloremque corporis ducimus corrupti
           nobis voluptates doloribus ipsam nobis mobis lorem color adispic?
         </p>
-        <a
-          href="https://github.com"
-          class="logo-link"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img
-            src="github-icon.svg"
-            aria-label="Visit my GitHub profile"
-            alt=""
-            width="24"
-            height="24"
-          />
-        </a>
-        <a
-          href="https://www.linkedin.com"
-          class="logo-link"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img
-            src="linkedin-icon.svg"
-            aria-label="Visit my LinkedIn profile"
-            alt=""
-            width="24"
-            height="24"
-          />
-        </a>
-        <a
-          href="https://x.com"
-          class="logo-link"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img
-            src="x-icon.svg"
-            aria-label="Visit my X profile"
-            alt=""
-            width="24"
-            height="24"
-          />
-        </a>
+        <nav aria-label="Social links">
+          <a
+            href="https://github.com"
+            aria-label="Visit Vathoz Dev on GitHub"
+            class="logo-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="github-icon.svg" alt="" width="24" height="24" />
+          </a>
+          <a
+            href="https://www.linkedin.com"
+            aria-label="Visit Vathoz Dev on LinkedIn"
+            class="logo-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="linkedin-icon.svg" alt="" width="24" height="24" />
+          </a>
+          <a
+            href="https://x.com"
+            aria-label="Visit Vathoz Dev on X"
+            class="logo-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img src="x-icon.svg" alt="" width="24" height="24" />
+          </a>
+        </nav>
       </div>
-    </section>
+    </header>
     <main>
-      <h2>My Projects</h2>
-      <section class="cards">
+      <section class="cards" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">My Projects</h2>
         <article class="card">
-          <img src="project1.jpg" alt="Project 1" />
+          <img src="project1.jpg" alt="Screenshot or preview of Project 1" />
           <h3>
             Project 1
             <a
               href="https://github.com"
+              aria-label="Project 1 GitHub repository"
               class="logo-link"
               target="_blank"
               rel="noopener noreferrer"
-              ><img
-                src="github-icon.svg"
-                aria-label="Visit my GitHub profile"
-                alt=""
-                width="24"
-                height="24"
+              ><img src="github-icon.svg" alt="" width="24" height="24"
             /></a>
             <a
               href="https://projectsiteplaceholder.com"
+              aria-label="Project 1 live website"
               class="logo-link"
               target="_blank"
               rel="noopener noreferrer"
-              ><img
-                src="website-icon.svg"
-                aria-label="Visit Project 1 website"
-                alt=""
-                width="24"
-                height="24"
+              ><img src="website-icon.svg" alt="" width="24" height="24"
             /></a>
           </h3>
           <p>Description for Project 1</p>
         </article>
         <article class="card">
-          <img src="project2.jpg" alt="Project 2" />
+          <img src="project2.jpg" alt="Screenshot or preview of Project 2" />
           <h3>
             Project 2
             <a
               href="https://github.com"
+              aria-label="Project 2 GitHub repository"
               class="logo-link"
               target="_blank"
               rel="noopener noreferrer"
-              ><img
-                src="github-icon.svg"
-                aria-label="Visit my GitHub profile"
-                alt=""
-                width="24"
-                height="24"
+              ><img src="github-icon.svg" alt="" width="24" height="24"
             /></a>
             <a
               href="https://projectsiteplaceholder.com"
+              aria-label="Project 2 live website"
               class="logo-link"
               target="_blank"
               rel="noopener noreferrer"
-              ><img
-                src="website-icon.svg"
-                aria-label="Visit Project 2 website"
-                alt=""
-                width="24"
-                height="24"
+              ><img src="website-icon.svg" alt="" width="24" height="24"
             /></a>
           </h3>
           <p>Description for Project 2</p>
         </article>
         <article class="card">
-          <img src="project3.jpg" alt="Project 3" />
+          <img src="project3.jpg" alt="Screenshot or preview of Project 3" />
           <h3>
             Project 3
             <a
               href="https://github.com"
+              aria-label="Project 3 GitHub repository"
               class="logo-link"
               target="_blank"
               rel="noopener noreferrer"
-              ><img
-                src="github-icon.svg"
-                aria-label="Visit my GitHub profile"
-                alt=""
-                width="24"
-                height="24"
+              ><img src="github-icon.svg" alt="" width="24" height="24"
             /></a>
             <a
               href="https://projectsiteplaceholder.com"
+              aria-label="Project 3 live website"
               class="logo-link"
               target="_blank"
               rel="noopener noreferrer"
-              ><img
-                src="website-icon.svg"
-                aria-label="Visit Project 3 website"
-                alt=""
-                width="24"
-                height="24"
+              ><img src="website-icon.svg" alt="" width="24" height="24"
             /></a>
           </h3>
           <p>Description for Project 3</p>
         </article>
         <article class="card">
-          <img src="project4.jpg" alt="Project 4" />
+          <img src="project4.jpg" alt="Screenshot or preview of Project 4" />
           <h3>
             Project 4
             <a
               href="https://github.com"
+              aria-label="Project 4 GitHub repository"
               class="logo-link"
               target="_blank"
               rel="noopener noreferrer"
-              ><img
-                src="github-icon.svg"
-                aria-label="Visit my GitHub profile"
-                alt=""
-                width="24"
-                height="24"
+              ><img src="github-icon.svg" alt="" width="24" height="24"
             /></a>
             <a
               href="https://projectsiteplaceholder.com"
+              aria-label="Project 4 live website"
               class="logo-link"
               target="_blank"
               rel="noopener noreferrer"
-              ><img
-                src="website-icon.svg"
-                aria-label="Visit Project 4 website"
-                alt=""
-                width="24"
-                height="24"
+              ><img src="website-icon.svg" alt="" width="24" height="24"
             /></a>
           </h3>
           <p>Description for Project 4</p>
         </article>
         <article class="card">
-          <img src="project5.jpg" alt="Project 5" />
+          <img src="project5.jpg" alt="Screenshot or preview of Project 5" />
           <h3>
             Project 5
             <a
               href="https://github.com"
+              aria-label="Project 5 GitHub repository"
               class="logo-link"
               target="_blank"
               rel="noopener noreferrer"
-              ><img
-                src="github-icon.svg"
-                aria-label="Visit my GitHub profile"
-                alt=""
-                width="24"
-                height="24"
+              ><img src="github-icon.svg" alt="" width="24" height="24"
             /></a>
             <a
               href="https://projectsiteplaceholder.com"
+              aria-label="Project 5 live website"
               class="logo-link"
               target="_blank"
               rel="noopener noreferrer"
-              ><img
-                src="website-icon.svg"
-                aria-label="Visit Project 5 website"
-                alt=""
-                width="24"
-                height="24"
+              ><img src="website-icon.svg" alt="" width="24" height="24"
             /></a>
           </h3>
           <p>Description for Project 5</p>
         </article>
         <article class="card">
-          <img src="project6.jpg" alt="Project 6" />
+          <img src="project6.jpg" alt="Screenshot or preview of Project 6" />
           <h3>
             Project 6
             <a
               href="https://github.com"
+              aria-label="Project 6 GitHub repository"
               class="logo-link"
               target="_blank"
               rel="noopener noreferrer"
-              ><img
-                src="github-icon.svg"
-                aria-label="Visit my GitHub profile"
-                alt=""
-                width="24"
-                height="24"
+              ><img src="github-icon.svg" alt="" width="24" height="24"
             /></a>
             <a
               href="https://projectsiteplaceholder.com"
+              aria-label="Project 6 live website"
               class="logo-link"
               target="_blank"
               rel="noopener noreferrer"
-              ><img
-                src="website-icon.svg"
-                aria-label="Visit Project 6 website"
-                alt=""
-                width="24"
-                height="24"
+              ><img src="website-icon.svg" alt="" width="24" height="24"
             /></a>
           </h3>
           <p>Description for Project 6</p>
@@ -257,52 +200,41 @@
     <footer>
       <h2>Contact me</h2>
       <p>Feel free to reach out!</p>
-      <p>address: 123 Main Street, City, State 12345</p>
-      <p>email:example@mail.com</p>
-      <p>phone: (123) 456-7890</p>
-      <a
-        href="https://github.com"
-        class="logo-link"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <img
-          src="github-icon.svg"
-          aria-label="Visit my GitHub profile"
-          alt=""
-          width="24"
-          height="24"
-        />
-      </a>
-      <a
-        href="https://www.linkedin.com"
-        class="logo-link"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <img
-          src="linkedin-icon.svg"
-          aria-label="Visit my LinkedIn profile"
-          alt=""
-          width="24"
-          height="24"
-        />
-      </a>
-      <a
-        href="https://x.com"
-        class="logo-link"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <img
-          src="x-icon.svg"
-          aria-label="Visit my X profile"
-          alt=""
-          width="24"
-          height="24"
-        />
-      </a>
-      <img src="img.jpg" alt="will be updated" srcset="img.jpg 1x" />
+      <address>
+        <p>123 Main Street, City, State 12345</p>
+        <p>Email: <a href="mailto:example@mail.com">example@mail.com</a></p>
+        <p>Phone: <a href="tel:+11234567890">(123) 456-7890</a></p>
+      </address>
+      <nav aria-label="Footer social links">
+        <a
+          href="https://github.com"
+          aria-label="Visit Vathoz Dev on GitHub"
+          class="logo-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="github-icon.svg" alt="" width="24" height="24" />
+        </a>
+        <a
+          href="https://www.linkedin.com"
+          aria-label="Visit Vathoz Dev on LinkedIn"
+          class="logo-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="linkedin-icon.svg" alt="" width="24" height="24" />
+        </a>
+        <a
+          href="https://x.com"
+          aria-label="Visit Vathoz Dev on X"
+          class="logo-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img src="x-icon.svg" alt="" width="24" height="24" />
+        </a>
+      </nav>
+      <img src="img.jpg" srcset="img.jpg 1x" alt="" />
     </footer>
   </body>
 </html>
