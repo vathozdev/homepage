@@ -63,3 +63,26 @@ nav a {
 nav a:hover {
   opacity: 0.7;
 }
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px 16px;
+    text-align: left;
+}
+
+#projects-heading {
+  text-align: center;
+}
+
+.card img {
+  width: 10%;
+  height: auto;
+}
+
+.card h3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
