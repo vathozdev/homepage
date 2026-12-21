@@ -45,8 +45,8 @@ h2 {
 }
 
 #about p {
-    font-size: 1rem;
-    line-height: 1.6;
+  font-size: 1rem;
+  line-height: 1.6;
 }
 
 nav {
@@ -65,24 +65,84 @@ nav a:hover {
 }
 
 .cards {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    padding: 24px 16px;
-    text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px 16px;
+  text-align: left;
+}
+
+.card {
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
 }
 
 #projects-heading {
   text-align: center;
 }
 
-.card img {
-  width: 10%;
-  height: auto;
+.card > img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
 }
 
-.card h3 {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-links {
+  display: flex;
+  gap: 12px;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+}
+
+.card-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 16px;
+  background-color: #1e3a5f;
+  color: #ffffff;
+}
+
+address {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-style: normal;
+}
+
+footer > img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+footer address a {
+    color: inherit;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+
+footer address a:hover {
+    opacity: 0.7;
 }
